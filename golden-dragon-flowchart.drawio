@@ -1,0 +1,725 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.4.0" pages="4">
+  <diagram id="manual" name="1. Current Manual Process">
+    <mxGraphModel dx="2066" dy="1075" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-17" edge="1" parent="1" source="s8b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.69;entryY=-0.038;entryDx=0;entryDy=0;entryPerimeter=0;fillColor=#60a917;strokeColor=#2D7600;dashed=1;strokeWidth=2;" target="s9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8b" edge="1" parent="1" source="s8b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#66bb6a;dashed=1;" target="s9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3b" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#999999;dashed=1;" target="s4b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4b" edge="1" parent="1" source="s4b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#999999;dashed=1;" target="s5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6b" edge="1" parent="1" source="s6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#999999;dashed=1;" target="s7b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-box" parent="1" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="LEGEND&#xa;&#xa;User Action&#xa;&#xa;Automated&#xa;&#xa;Manual Step&#xa;&#xa;Semi automated &#xa;CRM Alternative&#xa;&#xa;🆔 User ID&#xa;&#xa;Fully Automated &#xa;&#xa;" vertex="1">
+          <mxGeometry height="280" width="300" x="1230" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-13" edge="1" parent="1" source="l4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l4" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=1;dashed=1;opacity=50;gradientColor=light-dark(#D79B00,#CD9500);" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;fontSize=20;fontStyle=1;align=left" value="Current Manual Process (Google Sheets + CRM Option)" vertex="1">
+          <mxGeometry height="30" width="600" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;fontSize=12;fontColor=light-dark(#D79B00,#FFFFFF);align=left" value="5 manual steps with Sheets | 4 manual steps with CRM | Total: 10-60 minutes" vertex="1">
+          <mxGeometry height="20" width="700" x="40" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-3" edge="1" parent="1" source="l1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="135" />
+              <mxPoint x="1330" y="135" />
+            </Array>
+            <mxPoint x="1300" y="135" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-5" edge="1" parent="1" source="l2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1300" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l2" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-23" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="244.9" />
+            </Array>
+            <mxPoint x="1360" y="245" as="sourcePoint" />
+            <mxPoint x="1300" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-7" edge="1" parent="1" source="l5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1310" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l5" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=1" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Social Ad&#xa;Facebook/Instagram ads" vertex="1">
+          <mxGeometry height="60" width="140" x="80" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Landing Page&#xa;User sees offer" vertex="1">
+          <mxGeometry height="60" width="140" x="80" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Fills Form&#xa;Name, phone, email, DOB" vertex="1">
+          <mxGeometry height="60" width="140" x="80" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Sends User Info&#xa;to Google Sheet" vertex="1">
+          <mxGeometry height="60" width="140" x="80" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s4b" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=1;dashed=1;opacity=50;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;gradientColor=light-dark(#D79B00,#CD9500);" value="CRM (Optional)&#xa;Better tracking&#xa;&amp; Automation" vertex="1">
+          <mxGeometry height="60" width="140" x="80" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Team Creates user&#39;s &#xa;GD account" vertex="1">
+          <mxGeometry height="60" width="170" x="280" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="GD Generates User ID&#xa;and temporary password" vertex="1">
+          <mxGeometry height="60" width="170" x="280" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="badge1" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;align=center" value="🆔 GDGS-00001" vertex="1">
+          <mxGeometry height="26" width="120" x="470" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Team Records ID + Password&#xa;Into Google Sheets" vertex="1">
+          <mxGeometry height="60" width="170" x="280" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-18" edge="1" parent="1" source="s7b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="s8b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s7b" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=1;dashed=1;opacity=50;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;gradientColor=#CD9500;" value="Team Records ID &amp; Password&#xa; into CRM&#xa;Manually" vertex="1">
+          <mxGeometry height="60" width="170" x="480" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Team manually creates &#xa;user account in payment&#xa;processing" vertex="1">
+          <mxGeometry height="60" width="170" x="280" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="s8b" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#66bb6a;strokeWidth=2;dashed=1;opacity=50;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="CRM Auto-Creates Users&#xa;Payment Processing account✓ " vertex="1">
+          <mxGeometry height="60" width="170" x="480" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="s9" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Send Credentials to user&#xa;Automatic: SMS + Email sent" vertex="1">
+          <mxGeometry height="60" width="170" x="280" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-20" edge="1" parent="1" source="s10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#0050ef;strokeColor=#001DBC;dashed=1;strokeWidth=2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="575" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s10" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Pays&#xa;Cash App/Venmo/PayPal" vertex="1">
+          <mxGeometry height="60" width="150" x="500" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="s11" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Payment Received " vertex="1">
+          <mxGeometry height="60" width="170" x="700" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="s12" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Team Manually Loads Credits&#xa;On to GD account" vertex="1">
+          <mxGeometry height="60" width="170" x="700" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-30" edge="1" parent="1" source="s13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#60a917;strokeColor=#2D7600;" target="bEP0X_yz9Y5SXKbT5fxk-29" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s13" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Team Sends Confirmation&#xa;Manual text to user" vertex="1">
+          <mxGeometry height="60" width="170" x="700" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="s14" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Ready&#xa;Total: 10-60 minutes" vertex="1">
+          <mxGeometry height="60" width="150" x="920" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;" target="s2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;" target="s3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;" target="s4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" edge="1" parent="1" source="s4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;" target="s5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" edge="1" parent="1" source="s5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;" target="s6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" edge="1" parent="1" source="s6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;" target="s7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" edge="1" parent="1" source="s7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;" target="s8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a7b" edge="1" parent="1" source="s7b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#66bb6a;dashed=1;" target="s8b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" edge="1" parent="1" source="s8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=light-dark(#D79B00,#CD9500);" target="s9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" edge="1" parent="1" source="s9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;" target="s10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" edge="1" parent="1" source="s10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;" target="s11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a11" edge="1" parent="1" source="s11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;" target="s12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a12" edge="1" parent="1" source="s12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;" target="s13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a13" edge="1" parent="1" source="s13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;" target="s14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-19" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=7;fontStyle=1;align=center;verticalAlign=middle" value="Also Possible Direct bank&#xa;transfers/wire? more &#xa;clarification needed" vertex="1">
+          <mxGeometry height="30" width="135" x="507.5" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-21" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.question;" value="" vertex="1">
+          <mxGeometry height="13" width="6.83" x="625.28" y="863.5" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-24" parent="1" style="rounded=1;fillColor=none;strokeColor=#2D7600;strokeWidth=1;dashed=1;opacity=50;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-28" edge="1" parent="1" source="bEP0X_yz9Y5SXKbT5fxk-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+            <mxPoint x="1390" y="274.92" as="sourcePoint" />
+            <mxPoint x="1330" y="274.92" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-29" parent="1" style="rounded=1;fillColor=none;strokeColor=#2D7600;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle;fontColor=#ffffff;dashed=1;" value="Team Sends Confirmation&#xa;Manual text to user" vertex="1">
+          <mxGeometry height="60" width="160" x="500" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="bEP0X_yz9Y5SXKbT5fxk-33" parent="1" style="text;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="CRM can Automate confirmation text back to user" vertex="1">
+          <mxGeometry height="30" width="125" x="517.5" y="945" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="recharge" name="2. User Recharge Flow">
+    <mxGraphModel dx="2066" dy="1075" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ra1" edge="1" parent="1" source="r1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#001DBC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#0050ef;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ra3" edge="1" parent="1" source="r3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="r4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra4" edge="1" parent="1" source="r4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra5" edge="1" parent="1" source="r5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#d79b00;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra5b" edge="1" parent="1" source="r5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#999999;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r6b" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra6b" edge="1" parent="1" source="r6b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#66bb6a;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="r7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="550" />
+              <mxPoint x="730" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-legend-box" parent="1" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10" value="LEGEND&#xa;&#xa;User Action&#xa;&#xa;Automated&#xa;&#xa;Manual Step&#xa;&#xa;Semi automated&#xa;CRM Alternative&#xa;&#xa;🆔 User ID&#xa;&#xa;" vertex="1">
+          <mxGeometry height="250" width="300" x="1230" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="r-l1-edge" edge="1" parent="1" source="r-l1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="135" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-l1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="r-l2-edge" edge="1" parent="1" source="r-l2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-l2" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="r-l3-edge" edge="1" parent="1" source="r-l3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-l3" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="r-l4-edge" edge="1" parent="1" source="r-l4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1330" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-l4" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#999999;strokeWidth=1;dashed=1;opacity=50;gradientColor=light-dark(#D79B00,#CD9500);" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="r-l5-edge" edge="1" parent="1" source="r-l5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1310" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r-l5" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=1" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1350" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="r-title" parent="1" style="text;fontSize=20;fontStyle=1;align=left;fontColor=light-dark(#000000,#FFFFFF)" value="User Recharge Flow (Existing User Adds More Credits)" vertex="1">
+          <mxGeometry height="30" width="600" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="r-subtitle" parent="1" style="text;fontSize=12;fontColor=light-dark(#D79B00,#FFFFFF);align=left" value="How users with existing accounts add more credits to keep playing" vertex="1">
+          <mxGeometry height="20" width="600" x="40" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Requests Recharge&#xa;Via payment dashboard" vertex="1">
+          <mxGeometry height="60" width="180" x="310" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Pays&#xa;Cash App/Venmo/PayPal" vertex="1">
+          <mxGeometry height="60" width="180" x="310" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Payment Received" vertex="1">
+          <mxGeometry height="60" width="180" x="310" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="r-badge" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;align=center" value="🆔 GDGS-00001" vertex="1">
+          <mxGeometry height="26" width="120" x="510" y="337" as="geometry" />
+        </mxCell>
+        <mxCell id="r-badge-note" parent="1" style="text;fontSize=9;fontColor=light-dark(#666666,#CCCCCC);fontStyle=2;align=center" value="Team identifies&#xa;user by ID" vertex="1">
+          <mxGeometry height="30" width="90" x="525" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Team Manually Loads Credits&#xa;Into GD using User ID" vertex="1">
+          <mxGeometry height="60" width="180" x="310" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Team Confirms Recharge&#xa;Manual text to user" vertex="1">
+          <mxGeometry height="60" width="180" x="310" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="Nlxrq9Ze2_uU163CjH2h-3" edge="1" parent="1" source="r6b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;endFill=0;strokeWidth=2;fillColor=#60a917;strokeColor=#2D7600;" target="Nlxrq9Ze2_uU163CjH2h-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="625" y="490" />
+              <mxPoint x="625" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r7" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Has New Credits&#xa;Can continue playing" vertex="1">
+          <mxGeometry height="60" width="180" x="750" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="r-q-box" parent="1" style="rounded=1;fillColor=#fff4e6;strokeColor=#d6b656;fontSize=15;fontColor=#d79b00;align=left;verticalAlign=top;spacingLeft=15;spacingTop=15;fontStyle=1" value="❓ OPEN QUESTIONS" vertex="1">
+          <mxGeometry height="220" width="850" x="80" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="r-q-text" parent="1" style="text;fontSize=18;fontColor=light-dark(#666666,#CCCCCC);align=left;verticalAlign=top;fontStyle=0" value="1. Is the recharge dashboard recharge page the same as the first payment link?&#xa;   Or does payment team provide a seperate?&#xa;&#xa;&#xa;" vertex="1">
+          <mxGeometry height="160" width="810" x="100" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="Nlxrq9Ze2_uU163CjH2h-2" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#66bb6a;strokeWidth=2;dashed=1;opacity=50;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="" vertex="1">
+          <mxGeometry height="50" width="170" x="540" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="r-note-crm" parent="1" style="text;fontSize=11;fontStyle=1;fontColor=light-dark(#2D7600,#66FF66);align=center" value="CRM can automate&#xa;confirmation text back to user&#xa;" vertex="1">
+          <mxGeometry height="40" width="176.25" x="536.88" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="Nlxrq9Ze2_uU163CjH2h-5" edge="1" parent="1" source="r6b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#60a917;strokeColor=#2D7600;dashed=1;" target="r6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r6b" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#66bb6a;strokeWidth=2;dashed=1;opacity=50;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="CRM Auto-Sends&#xa;Confirmation text✓" vertex="1">
+          <mxGeometry height="60" width="170" x="540" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="Nlxrq9Ze2_uU163CjH2h-9" edge="1" parent="1" style="curved=1;endArrow=classic;html=1;rounded=0;entryX=1.011;entryY=0.617;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1;shadow=0;flowAnimation=1;" target="r7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="100" />
+              <mxPoint x="400" y="90" />
+              <mxPoint x="400" y="70" />
+              <mxPoint x="770" y="120" />
+              <mxPoint x="1080" y="340" />
+            </Array>
+            <mxPoint x="400" y="120" as="sourcePoint" />
+            <mxPoint x="450" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="payment-api" name="3. CRM vs Manual Comparison">
+    <mxGraphModel dx="2066" dy="1075" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="comp-title" parent="1" style="text;fontSize=24;fontStyle=1;align=center;fontColor=light-dark(#000000,#FFFFFF)" value="CRM vs Manual Process: Side-by-Side Comparison" vertex="1">
+          <mxGeometry height="40" width="1200" x="200" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="comp-subtitle" parent="1" style="text;fontSize=14;fontColor=light-dark(#D79B00,#FFFFFF);align=center;fontStyle=1" value="Why CRM automation matters: fewer manual steps, faster turnaround, scalable growth" vertex="1">
+          <mxGeometry height="30" width="1200" x="200" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-bg" parent="1" style="rounded=1;fillColor=#fff4e6;strokeColor=#d79b00;strokeWidth=3;opacity=20" value="" vertex="1">
+          <mxGeometry height="880" width="660" x="70" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-header" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;fontSize=18;fontStyle=1;align=center;verticalAlign=middle" value="❌ MANUAL PROCESS&#xa;(Google Sheets Only)" vertex="1">
+          <mxGeometry height="70" width="580" x="120" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-stats" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#d79b00;strokeWidth=2" value="" vertex="1">
+          <mxGeometry height="120" width="580" x="120" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-stat1" parent="1" style="text;fontSize=16;fontStyle=1;fontColor=#d79b00;align=left" value="⏱️ TIME: 10-60 minutes" vertex="1">
+          <mxGeometry height="30" width="520" x="150" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-stat2" parent="1" style="text;fontSize=16;fontStyle=1;fontColor=#d79b00;align=left" value="👥 MANUAL STEPS: 5 steps require human action" vertex="1">
+          <mxGeometry height="20" width="520" x="150" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-stat3" parent="1" style="text;fontSize=16;fontStyle=1;fontColor=#d79b00;align=left" value="📊 SCALABILITY: Limited (team bottleneck)" vertex="1">
+          <mxGeometry height="30" width="520" x="150" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-steps-title" parent="1" style="text;fontSize=14;fontStyle=1;fontColor=#d79b00;align=left" value="STEP-BY-STEP BREAKDOWN:" vertex="1">
+          <mxGeometry height="30" width="520" x="150" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="srSdI3WM9kxV1mNtHtnn-1" edge="1" parent="1" source="m-step1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;endArrow=none;endFill=0;" target="m-step3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step1" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="1️⃣ User fills form → Auto-saves to Google Sheets" vertex="1">
+          <mxGeometry height="50" width="520" x="150" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step1-note" parent="1" style="text;fontSize=12;fontColor=#2D7600;fontStyle=2;align=left" value="✓ Automated" vertex="1">
+          <mxGeometry height="25" width="80" x="450" y="472.5" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step2" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="2️⃣ Team manually creates GD account" vertex="1">
+          <mxGeometry height="50" width="520" x="150" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step2-note" parent="1" style="text;fontSize=12;fontColor=#d79b00;fontStyle=2;align=left" value="❌ Manual (5-15 min)" vertex="1">
+          <mxGeometry height="30" width="120" x="390" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="srSdI3WM9kxV1mNtHtnn-2" edge="1" parent="1" source="m-step3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;endArrow=none;endFill=0;dashed=1;" target="m-step5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step3" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="3️⃣ Team manually records ID + password in Sheets" vertex="1">
+          <mxGeometry height="50" width="520" x="150" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step3-note" parent="1" style="text;fontSize=12;fontColor=#d79b00;fontStyle=2;align=left" value="❌ Manual (2-5 min)" vertex="1">
+          <mxGeometry height="25" width="100" x="460" y="612.5" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step4" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="4️⃣ Team manually creates payment processor account" vertex="1">
+          <mxGeometry height="50" width="520" x="150" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step4-note" parent="1" style="text;fontSize=12;fontColor=#d79b00;fontStyle=2;align=left" value="❌ Manual (3-10 min)" vertex="1">
+          <mxGeometry height="25" width="100" x="480" y="682.5" as="geometry" />
+        </mxCell>
+        <mxCell id="srSdI3WM9kxV1mNtHtnn-3" edge="1" parent="1" source="m-step5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;dashed=1;" target="m-step7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step5" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="5️⃣ Send credentials → User pays → Payment received" vertex="1">
+          <mxGeometry height="50" width="520" x="150" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step5-note" parent="1" style="text;fontSize=12;fontColor=#2D7600;fontStyle=2;align=left" value="✓ Automated" vertex="1">
+          <mxGeometry height="25" width="70" x="480" y="752.5" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step6" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="6️⃣ Team manually loads credits into GD account" vertex="1">
+          <mxGeometry height="50" width="520" x="150" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step6-note" parent="1" style="text;fontSize=12;fontColor=#d79b00;fontStyle=2;align=left" value="❌ Manual (5-20 min)" vertex="1">
+          <mxGeometry height="25" width="110" x="450" y="822.5" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step7" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="7️⃣ Team manually sends confirmation text to user" vertex="1">
+          <mxGeometry height="50" width="520" x="150" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="m-step7-note" parent="1" style="text;fontSize=12;fontColor=#d79b00;fontStyle=2;align=left" value="❌ Manual (1-3 min)" vertex="1">
+          <mxGeometry height="25" width="100" x="460" y="892.5" as="geometry" />
+        </mxCell>
+        <mxCell id="manual-total" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#d79b00" value="⚠️ TOTAL: 5 manual steps | 10-60 minutes | Heavy team workload" vertex="1">
+          <mxGeometry height="60" width="580" x="120" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-bg" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=3;opacity=20" value="" vertex="1">
+          <mxGeometry height="880" width="660" x="850" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-header" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=3;fontSize=18;fontStyle=1;align=center;verticalAlign=middle;gradientColor=light-dark(#D79B00,#66FF66)" value="✅ CRM AUTOMATION&#xa;(With CRM Platform)" vertex="1">
+          <mxGeometry height="70" width="580" x="900" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-stats" parent="1" style="rounded=1;fillColor=#ffffff;strokeColor=#66bb6a;strokeWidth=2" value="" vertex="1">
+          <mxGeometry height="120" width="580" x="900" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-stat1" parent="1" style="text;fontSize=16;fontStyle=1;fontColor=#2D7600;align=left" value="⚡ TIME: 5-30 minutes (50% faster)" vertex="1">
+          <mxGeometry height="30" width="520" x="930" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-stat2" parent="1" style="text;fontSize=16;fontStyle=1;fontColor=#2D7600;align=left" value="🤖 MANUAL STEPS: 4 steps (1 less than Sheets)" vertex="1">
+          <mxGeometry height="30" width="520" x="930" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-stat3" parent="1" style="text;fontSize=16;fontStyle=1;fontColor=#2D7600;align=left" value="🚀 SCALABILITY: Better (CRM handles more load)" vertex="1">
+          <mxGeometry height="30" width="520" x="930" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-steps-title" parent="1" style="text;fontSize=14;fontStyle=1;fontColor=#2D7600;align=left" value="STEP-BY-STEP BREAKDOWN:" vertex="1">
+          <mxGeometry height="30" width="520" x="930" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step1" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="1️⃣ User fills form → Auto-saves to CRM" vertex="1">
+          <mxGeometry height="50" width="520" x="930" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step1-note" parent="1" style="text;fontSize=12;fontColor=#2D7600;fontStyle=2;align=left" value="✓ Automated + better tracking" vertex="1">
+          <mxGeometry height="20" width="140" x="1180" y="472.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step2" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="2️⃣ Team manually creates GD account" vertex="1">
+          <mxGeometry height="50" width="520" x="930" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step2-note" parent="1" style="text;fontSize=12;fontColor=light-dark(#2D7600, #ffffff);fontStyle=2;align=left" value="❌ Manual (5-15 min) - same as Sheets" vertex="1">
+          <mxGeometry height="20" width="500" x="1170" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step3" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle;gradientColor=light-dark(#D79B00,#66FF66)" value="3️⃣ CRM auto-records ID + password" vertex="1">
+          <mxGeometry height="50" width="520" x="930" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step3-note" parent="1" style="text;fontSize=12;fontColor=light-dark(#2D7600,#FFFFFF);fontStyle=2;align=left" value="✅ CRM AUTOMATED (instant)" vertex="1">
+          <mxGeometry height="20" width="500" x="1160" y="612.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step4" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle;gradientColor=light-dark(#D79B00,#66FF66)" value="4️⃣ CRM auto-creates payment processor account" vertex="1">
+          <mxGeometry height="50" width="520" x="930" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step4-note" parent="1" style="text;fontSize=12;fontColor=light-dark(#2D7600,#FFFFFF);fontStyle=2;align=left" value="✅ CRM AUTOMATED (instant)" vertex="1">
+          <mxGeometry height="20" width="500" x="1240" y="682.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step5" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="5️⃣ Send credentials → User pays → Payment received" vertex="1">
+          <mxGeometry height="50" width="520" x="930" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step5-note" parent="1" style="text;fontSize=12;fontColor=light-dark(#2D7600, #c7d4c4);fontStyle=2;align=left" value="✓ Automated - same as Sheets" vertex="1">
+          <mxGeometry height="20" width="500" x="1260" y="752.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step6" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle" value="6️⃣ Team manually loads credits into GD account" vertex="1">
+          <mxGeometry height="50" width="520" x="930" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step6-note" parent="1" style="text;fontSize=12;fontColor=#d79b00;fontStyle=2;align=left" value="❌ Manual (5-20 min) - GD bottleneck" vertex="1">
+          <mxGeometry height="20" width="500" x="1230" y="825" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step7" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=2;fontSize=12;fontStyle=1;align=left;spacingLeft=15;verticalAlign=middle;gradientColor=light-dark(#D79B00,#66FF66)" value="7️⃣ CRM auto-sends confirmation text to user" vertex="1">
+          <mxGeometry height="50" width="520" x="930" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="c-step7-note" parent="1" style="text;fontSize=12;fontColor=light-dark(#2D7600,#FFFFFF);fontStyle=2;align=left" value="✅ CRM AUTOMATED (instant)" vertex="1">
+          <mxGeometry height="20" width="500" x="1210" y="892.5" as="geometry" />
+        </mxCell>
+        <mxCell id="crm-total" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=3;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;fontColor=#2D7600" value="✅ TOTAL: 4 manual steps | 5-30 minutes | Lighter team workload" vertex="1">
+          <mxGeometry height="60" width="580" x="900" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="summary-box" parent="1" style="rounded=1;fillColor=#fff4e6;strokeColor=#d6b656;strokeWidth=3" value="" vertex="1">
+          <mxGeometry height="100" width="1440" x="80" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="summary-title" parent="1" style="text;fontSize=18;fontStyle=1;fontColor=#d79b00;align=center" value="🎯 THE VERDICT:" vertex="1">
+          <mxGeometry height="30" width="1400" x="100" y="1095" as="geometry" />
+        </mxCell>
+        <mxCell id="summary-text" parent="1" style="text;fontSize=15;fontColor=light-dark(#666666,#CCCCCC);align=center;verticalAlign=middle;fontStyle=1" value="CRM saves 1 manual step + automates 3 tasks (record ID, create payment account, send confirmation). Result: 50% faster turnaround, better tracking, more scalable.&#xa;⚠️ Golden Dragon credit loading remains manual bottleneck in BOTH approaches (GD has no APIs)." vertex="1">
+          <mxGeometry height="45" width="1360" x="130" y="1125" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="full-auto" name="4. Full Automation">
+    <mxGraphModel dx="2066" dy="1075" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="la1" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la2" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la3" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la4" edge="1" parent="1" source="s4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la5" edge="1" parent="1" source="s5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la6" edge="1" parent="1" source="s6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la7" edge="1" parent="1" source="s7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la8" edge="1" parent="1" source="s8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la9" edge="1" parent="1" source="s9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la10" edge="1" parent="1" source="s10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s11" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="la11" edge="1" parent="1" source="s11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra1" edge="1" parent="1" source="r1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra1b" edge="1" parent="1" source="r1b" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#6c8ebf;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra2" edge="1" parent="1" source="r2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra3" edge="1" parent="1" source="r3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra4" edge="1" parent="1" source="r4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#82b366;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="r5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f-title" parent="1" style="text;fontSize=24;fontStyle=1;align=center;fontColor=light-dark(#000000,#FFFFFF)" value="Full Automation (Phase 2: New Platform)" vertex="1">
+          <mxGeometry height="40" width="1200" x="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="f-subtitle-box" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=2;fontSize=15;fontColor=light-dark(#2D7600,#FFFFFF);align=center;verticalAlign=middle;fontStyle=1" value="Replace Golden Dragon with platform that has Account Creation API + Credit Loading API" vertex="1">
+          <mxGeometry height="40" width="1200" x="200" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-header-left" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=3;fontSize=15;fontStyle=1;align=center;verticalAlign=middle" value="NEW USER SIGNUP FLOW (Complete)" vertex="1">
+          <mxGeometry height="45" width="340" x="60" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-desc-left" parent="1" style="rounded=1;fillColor=#fff4e6;strokeColor=#d6b656;fontSize=12;fontColor=light-dark(#666666,#CCCCCC);align=center;verticalAlign=middle" value="From first ad view to ready to play - every step shown" vertex="1">
+          <mxGeometry height="30" width="340" x="60" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Social Ad&#xa;Facebook/Instagram" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Clicks Ad" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Landing Page Loads" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Fills Form&#xa;Name, phone, email, DOB" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Form Submitted&#xa;Data sent to API" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="API Creates Account&#xa;✓ 2 seconds" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value=" Generates User ID&#xa;&amp; temporary password" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="s7-badge" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=1;align=center" value="🆔 GDGS-00001" vertex="1">
+          <mxGeometry height="22" width="95" x="320" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="eTJ3N7ycaRTVOiu00Ike-2" edge="1" parent="1" source="s8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="eTJ3N7ycaRTVOiu00Ike-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Send Credentials&#xa;SMS + Email (instant)" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="s9" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Pays&#xa;Cash App/Venmo/PayPal" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="s10" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Payment Received" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="s11" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Webhook Auto-Loads&#xa;✓ Credits (instant)" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="s12" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=3;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Ready to Play&#xa;✓ Total: &lt;60 seconds" vertex="1">
+          <mxGeometry height="50" width="150" x="155" y="1015" as="geometry" />
+        </mxCell>
+        <mxCell id="s-total-box" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=2;fontSize=12;fontColor=light-dark(#2D7600,#FFFFFF);align=center;verticalAlign=middle;fontStyle=1" value="✓ 0 manual steps | 100% automated | Instant" vertex="1">
+          <mxGeometry height="35" width="340" x="60" y="1085" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-header-right" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=3;fontSize=15;fontStyle=1;align=center;verticalAlign=middle" value="AUTOMATED RECHARGE OPTIONS" vertex="1">
+          <mxGeometry height="45" width="340" x="480" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="flow-desc-right" parent="1" style="rounded=1;fillColor=#fff4e6;strokeColor=#d6b656;fontSize=12;fontColor=light-dark(#666666,#CCCCCC);align=center;verticalAlign=middle" value="Website dashboard + in-game recharge | All automated" vertex="1">
+          <mxGeometry height="30" width="340" x="480" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User on Website&#xa;Clicks &#39;Add Credits&#39;" vertex="1">
+          <mxGeometry height="50" width="150" x="500" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="r1b" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="In-Game&#xa;Recharge button" vertex="1">
+          <mxGeometry height="50" width="150" x="670" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Pays&#xa;Instant checkout" vertex="1">
+          <mxGeometry height="50" width="150" x="575" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Payment Received" vertex="1">
+          <mxGeometry height="50" width="150" x="575" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="r3-badge" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=1;align=center" value="🆔 GDGS-00001" vertex="1">
+          <mxGeometry height="22" width="95" x="740" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="Webhook Auto-Loads&#xa;✓ Credits (instant)" vertex="1">
+          <mxGeometry height="50" width="150" x="575" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=3;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="User Ready&#xa;✓ Total: &lt;10 seconds" vertex="1">
+          <mxGeometry height="50" width="150" x="575" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="r-total-box" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=2;fontSize=12;fontColor=light-dark(#2D7600,#FFFFFF);align=center;verticalAlign=middle;fontStyle=1" value="✓ 0 manual steps | 100% automated | Instant&#xa;✓ Available 24/7 from website or in-game" vertex="1">
+          <mxGeometry height="45" width="340" x="490" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="rover-box" parent="1" style="rounded=1;fillColor=#fff4e6;strokeColor=#d79b00;strokeWidth=3;fontSize=15;fontColor=light-dark(#D79B00,#DD9800);align=left;verticalAlign=top;spacingLeft=15;spacingTop=15;fontStyle=1" value="      🔍 PLATFORM RESEARCH STATUS" vertex="1">
+          <mxGeometry height="430" width="470" x="900" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="rover-text" parent="1" style="text;fontSize=14;fontColor=light-dark(#666666,#CCCCCC);align=left;verticalAlign=top;fontStyle=0" value="Rover is actively exploring alternative&#xa;platforms THIS WEEK&#xa;&#xa;New platform MUST have:&#xa;&#xa;✓ Account Creation API&#xa;   (auto-generate accounts with unique ID)&#xa;&#xa;✓ Credit Loading API&#xa;   (auto-transfer funds to user account)&#xa;&#xa;✓ Webhook Support&#xa;   (real-time payment notifications)&#xa;&#xa;✓ Integration with payment processing team&#xa;   (most likely we have our own website with &#xa;recharge page so a secure checkout integration) &#xa;&#xa;&#xa;Timeline: Research in progress this week&#xa;Decision: After Phase 1 market test results" vertex="1">
+          <mxGeometry height="350" width="430" x="930" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="f-legend-box" parent="1" style="rounded=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10" value="LEGEND&#xa;&#xa;User Action&#xa;&#xa;Automated&#xa;&#xa;🆔 User ID&#xa;&#xa;" vertex="1">
+          <mxGeometry height="140" width="250" x="900" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="f-l1-edge" edge="1" parent="1" source="f-l1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000" y="625" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f-l1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1050" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="f-l2-edge" edge="1" parent="1" source="f-l2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000" y="655" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f-l2" parent="1" style="rounded=1;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1050" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="f-l3-edge" edge="1" parent="1" source="f-l3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1000" y="685" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f-l3" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontStyle=1" value="" vertex="1">
+          <mxGeometry height="10" width="60" x="1050" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="f-strategy-box" parent="1" style="rounded=1;fillColor=#fff4e6;strokeColor=#d6b656;strokeWidth=3" value="" vertex="1">
+          <mxGeometry height="90" width="1450" x="80" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="f-strategy-title" parent="1" style="rounded=1;fillColor=#fff2cc;strokeColor=#d6b656;strokeWidth=2;fontSize=18;fontColor=light-dark(#D79B00,#FFFFFF);align=center;fontStyle=1" value="PHASE 1 vs PHASE 2 STRATEGY" vertex="1">
+          <mxGeometry height="35" width="1410" x="100" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="f-phase1-box" parent="1" style="rounded=1;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;fontSize=12;fontColor=light-dark(#666666,#CCCCCC);align=center;verticalAlign=middle" value="PHASE 1: Market Test (Current - 2-3 weeks)&#xa;Use Golden Dragon manual | Goal: 20k+ leads | Budget: $1,000+ | Accept manual bottlenecks" vertex="1">
+          <mxGeometry height="30" width="690" x="95" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="f-phase2-box" parent="1" style="rounded=1;fillColor=#e8f5e9;strokeColor=#66bb6a;strokeWidth=2;fontSize=12;fontColor=light-dark(#666666,#CCCCCC);align=center;verticalAlign=middle;fontStyle=0" value="PHASE 2: Full Automation (After Phase 1)&#xa;Switch to new platform with APIs | Scale to 1000s/day | Zero manual work | Result shown above" vertex="1">
+          <mxGeometry height="30" width="690" x="830" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="eTJ3N7ycaRTVOiu00Ike-1" parent="1" style="rounded=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;align=center;verticalAlign=middle" value="OR Immediately Prompted &#xa;with credentials on page" vertex="1">
+          <mxGeometry height="50" width="150" x="350" y="735" as="geometry" />
+        </mxCell>
+        <mxCell id="eTJ3N7ycaRTVOiu00Ike-3" edge="1" parent="1" source="s9" style="curved=1;endArrow=block;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;flowAnimation=1;endFill=0;startArrow=block;startFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="eTJ3N7ycaRTVOiu00Ike-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="840" />
+              <mxPoint x="400" y="840" />
+              <mxPoint x="420" y="820" />
+            </Array>
+            <mxPoint x="330" y="830" as="sourcePoint" />
+            <mxPoint x="430" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eTJ3N7ycaRTVOiu00Ike-5" edge="1" parent="1" source="f-legend-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="f-legend-box">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
